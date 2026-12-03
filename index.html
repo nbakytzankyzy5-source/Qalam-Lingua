@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0c5032" />
+  <title>Qalam Lingua — Your language journey</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/webp" href="assets/qalam-logo.webp" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#" data-page="dashboard">
+        <img class="brand-mark" src="assets/qalam-logo.webp" alt="Qalam Lingua logo" />
+        <span><strong>Qalam Lingua</strong><small>LEARN • GROW • CONNECT</small></span>
+      </a>
+      <div class="workspace-label">YOUR WORKSPACE</div>
+      <nav class="main-nav" aria-label="Main navigation">
+        <button class="nav-link active" data-page="dashboard"><span>⌂</span> Dashboard</button>
+        <button class="nav-link" data-page="journal"><span>▤</span> Language journal</button>
+        <button class="nav-link" data-page="goals"><span>◎</span> My goals</button>
+        <button class="nav-link" data-page="progress"><span>◔</span> Progress check</button>
+        <button class="nav-link" data-page="quizzes"><span>✳</span> Quizzes</button>
+        <div class="nav-divider"></div>
+        <div class="workspace-label">LEARNING LIBRARY</div>
+        <button class="nav-link" data-page="resources"><span>▧</span> Resources</button>
+        <button class="nav-link" data-page="explorer"><span>⌕</span> Language explorer</button>
+        <button class="nav-link" data-page="videos"><span>▷</span> Videos</button>
+        <button class="nav-link" data-page="methods"><span>✦</span> Learning methods</button>
+        <button class="nav-link" data-page="books"><span>▣</span> Books & stories</button>
+        <button class="nav-link" data-page="games"><span>♧</span> Language games</button>
+        <div class="nav-divider"></div>
+        <button class="nav-link" data-page="help"><span>?</span> Feedback & help</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="streak-card"><span class="streak-icon">✦</span><div><b id="streakNumber">1 day streak</b><small>Little steps add up.</small></div></div>
+        <button class="profile-mini" id="profileButton"><span class="avatar">N</span><span><b id="profileName">Language learner</b><small id="profileLevel">Beginner journey</small></span><span class="dots">···</span></button>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <div class="breadcrumb"><span>Workspace</span><i>/</i><b id="currentCrumb">Dashboard</b></div>
+        <div class="top-actions">
+          <span class="today" id="todayLabel"></span>
+          <button class="icon-button" title="Notifications" id="notifyButton">♧</button>
+          <button class="user-pill" id="topProfile"><span class="avatar small">N</span><span id="topName">Learner</span><span>⌄</span></button>
+        </div>
+      </header>
+      <div class="page-wrap">
+        <section class="page active" id="page-dashboard">
+          <div class="welcome-row">
+            <div><p class="eyebrow">YOUR LANGUAGE JOURNEY</p><h1>Hello, <span id="helloName">learner</span> <span class="wave">✦</span></h1><p class="muted">A little progress every day makes a big difference.</p></div>
+            <button class="primary-button" data-go="journal">＋ Add journal entry</button>
+          </div>
+          <div class="hero-card">
+            <div class="hero-copy"><span class="hero-tag">YOUR DAILY SPACE</span><h2>Make language<br>part of your life.</h2><p>Learn at your own pace, stay curious, and enjoy every small discovery.</p><button class="light-button" data-go="explorer">Explore languages <span>→</span></button></div>
+            <div class="hero-art"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="book-illustration"><span>文</span><small>HELLO<br>WORLD</small></div><div class="spark spark-a">✦</div><div class="spark spark-b">✧</div></div>
+          </div>
+          <div class="section-heading"><div><p class="eyebrow">OVERVIEW</p><h2>Your learning at a glance</h2></div><button class="text-button" data-go="progress">View progress →</button></div>
+          <div class="stats-grid">
+            <article class="stat-card"><span class="stat-icon mint">▤</span><div><small>Journal entries</small><strong id="statEntries">0</strong><em>your learning notes</em></div></article>
+            <article class="stat-card"><span class="stat-icon peach">◎</span><div><small>Active goals</small><strong id="statGoals">2</strong><em>keep moving forward</em></div></article>
+            <article class="stat-card"><span class="stat-icon yellow">✳</span><div><small>Quiz points</small><strong id="statPoints">0</strong><em>earned through practice</em></div></article>
+            <article class="stat-card"><span class="stat-icon blue">◷</span><div><small>Study sessions</small><strong id="statSessions">0</strong><em>one session at a time</em></div></article>
+          </div>
+          <div class="dashboard-grid">
+            <article class="panel continue-panel"><div class="panel-head"><div><p class="eyebrow">PICK UP WHERE YOU LEFT OFF</p><h3>Continue learning</h3></div><span class="status-pill">Your space</span></div><div class="continue-item"><span class="resource-icon">Aa</span><div><b>Build your vocabulary</b><small>Save useful words and revisit them</small></div><button class="round-arrow" data-go="journal">→</button></div><div class="continue-item"><span class="resource-icon pale">✦</span><div><b>Try a quick quiz</b><small>Practice and collect points</small></div><button class="round-arrow" data-go="quizzes">→</button></div><div class="continue-item"><span class="resource-icon gold">▷</span><div><b>Explore learning resources</b><small>Find something that inspires you</small></div><button class="round-arrow" data-go="resources">→</button></div></article>
+            <article class="panel today-panel"><div class="panel-head"><div><p class="eyebrow">A GENTLE REMINDER</p><h3>Today's focus</h3></div><span class="sun-icon">☼</span></div><p class="focus-quote">“Small steps every day lead to meaningful progress.”</p><div class="focus-progress"><div><span>Daily practice</span><b id="dailyPercent">0%</b></div><div class="progress-track"><span id="dailyBar" style="width:0%"></span></div></div><button class="outline-button" data-go="goals">Check my goals →</button></article>
+          </div>
+        </section>
+
+        <section class="page" id="page-journal">
+          <div class="page-title-row"><div><p class="eyebrow">REFLECT • COLLECT • REMEMBER</p><h1>My journal</h1><p class="muted">Keep your discoveries, new words and little wins in one place.</p></div><span class="page-symbol">▤</span></div>
+          <div class="content-grid journal-grid"><article class="panel form-panel"><h3>New journal entry</h3><p class="muted small">Write down something you learned today.</p><form id="journalForm"><label>Entry title<input id="entryTitle" required placeholder="e.g. Words I heard in a video"></label><label>Language<select id="entryLanguage"><option>English</option><option>Kazakh</option><option>Russian</option><option>Japanese</option><option>Other</option></select></label><label>Your notes<textarea id="entryBody" required rows="5" placeholder="What did you learn? What was interesting?"></textarea></label><button class="primary-button full" type="submit">Save entry <span>→</span></button></form></article><article class="panel"><div class="panel-head"><div><p class="eyebrow">YOUR COLLECTION</p><h3>Recent entries</h3></div><span class="status-pill" id="entryCount">0 entries</span></div><div id="journalList" class="stack-list empty-state">Your journal is waiting for its first entry.</div></article></div>
+          <article class="panel vocabulary-panel"><div class="panel-head"><div><p class="eyebrow">WORD BANK</p><h3>My vocabulary</h3></div><span class="status-pill">Personal collection</span></div><form id="wordForm" class="inline-form"><input id="wordInput" required placeholder="New word"><input id="meaningInput" required placeholder="Meaning"><button class="primary-button" type="submit">＋ Add word</button></form><div id="wordList" class="word-list empty-state">Add words you want to remember.</div></article>
+        </section>
+
+        <section class="page" id="page-goals">
+          <div class="page-title-row"><div><p class="eyebrow">YOUR DIRECTION</p><h1>My goals</h1><p class="muted">Choose a direction. Celebrate each step you take.</p></div><span class="page-symbol">◎</span></div>
+          <div class="content-grid goals-grid"><article class="panel form-panel"><h3>Create a goal</h3><form id="goalForm"><label>What would you like to achieve?<input id="goalTitle" required placeholder="e.g. Learn 20 new words"></label><label>Category<select id="goalCategory"><option>Vocabulary</option><option>Speaking</option><option>Listening</option><option>Reading</option><option>Writing</option><option>Consistency</option></select></label><label>Target number<input id="goalTarget" type="number" min="1" value="10" required></label><button class="primary-button full">Add goal →</button></form></article><article class="panel"><div class="panel-head"><div><p class="eyebrow">KEEP GOING</p><h3>Your goals</h3></div><span class="status-pill">Editable progress</span></div><div id="goalsList" class="stack-list"></div></article></div>
+        </section>
+
+        <section class="page" id="page-progress">
+          <div class="page-title-row"><div><p class="eyebrow">NOTICE YOUR GROWTH</p><h1>Progress check</h1><p class="muted">Your progress is more than a number. Look at what you have done.</p></div><span class="page-symbol">◔</span></div>
+          <div class="progress-overview"><article class="panel score-panel"><p class="eyebrow">YOUR ACTIVITY SCORE</p><div class="score-ring" id="scoreRing"><div><strong id="scoreValue">0%</strong><small>activity</small></div></div><p class="muted">Complete journal entries, goals and quizzes to build your learning activity.</p></article><article class="panel progress-details"><h3>Your learning milestones</h3><div class="milestone"><span class="milestone-icon">▤</span><div><b>Reflect in your journal</b><small id="milestoneJournal">No entries yet</small></div><strong id="milestoneJournalNum">0</strong></div><div class="milestone"><span class="milestone-icon yellow">✳</span><div><b>Practice with quizzes</b><small>Points collected</small></div><strong id="milestonePoints">0</strong></div><div class="milestone"><span class="milestone-icon blue">◎</span><div><b>Work towards goals</b><small>Goals completed</small></div><strong id="milestoneGoals">0</strong></div><div class="milestone"><span class="milestone-icon peach">◷</span><div><b>Study sessions</b><small>Quiz attempts and saved entries</small></div><strong id="milestoneSessions">0</strong></div></article></div>
+          <article class="panel reflection-panel"><p class="eyebrow">A MOMENT TO REFLECT</p><h3>What feels easier than it did before?</h3><textarea id="reflectionInput" rows="3" placeholder="I can understand... I feel more confident when..."></textarea><button class="primary-button" id="saveReflection">Save reflection</button><p class="muted small" id="reflectionSaved"></p></article>
+        </section>
+
+        <section class="page" id="page-quizzes">
+          <div class="page-title-row"><div><p class="eyebrow">PRACTICE MAKES PROGRESS</p><h1>Quizzes</h1><p class="muted">A quick way to check what you know. Learn from every answer.</p></div><span class="page-symbol">✳</span></div>
+          <div class="quiz-layout"><article class="panel quiz-panel"><div class="quiz-top"><span class="status-pill" id="quizCategory">ENGLISH • VOCABULARY</span><span class="muted small" id="quizCounter">Question 1 of 5</span></div><div class="quiz-progress"><span id="quizProgressBar"></span></div><div id="quizArea"><h2 id="questionText">What does “curious” mean?</h2><div class="answer-grid" id="answerOptions"></div></div><div class="quiz-footer"><span class="muted small" id="quizFeedback">Choose the best answer.</span><button class="primary-button" id="nextQuestion" disabled>Next question →</button></div></article><aside class="panel quiz-aside"><span class="stat-icon yellow">✳</span><h3>Learn by trying</h3><p class="muted">It is okay to make mistakes. Every answer gives you a chance to understand something better.</p><div class="quiz-points"><small>YOUR TOTAL POINTS</small><strong id="quizTotalPoints">0</strong></div><button class="outline-button full" id="restartQuiz">Restart quiz</button></aside></div>
+        </section>
+
+        <section class="page" id="page-resources">
+          <div class="page-title-row"><div><p class="eyebrow">A WORLD OF LEARNING</p><h1>Resources</h1><p class="muted">Explore helpful ideas and build a learning routine that works for you.</p></div><span class="page-symbol">▧</span></div>
+          <div class="filter-row"><button class="filter-chip selected" data-filter="All">All</button><button class="filter-chip" data-filter="Vocabulary">Vocabulary</button><button class="filter-chip" data-filter="Listening">Listening</button><button class="filter-chip" data-filter="Speaking">Speaking</button><button class="filter-chip" data-filter="Reading">Reading</button></div><div class="resource-grid" id="resourceGrid"></div>
+        </section>
+
+        <section class="page" id="page-explorer">
+          <div class="explorer-hero"><p class="eyebrow">BE CURIOUS ABOUT THE WORLD</p><h1>Language explorer</h1><p>Every language opens a different window into the world.</p></div>
+          <div class="language-grid"><button class="language-card" data-language="English"><span>🇬🇧</span><b>English</b><small>Global communication</small></button><button class="language-card" data-language="Kazakh"><span>🇰🇿</span><b>Kazakh</b><small>Culture and connection</small></button><button class="language-card" data-language="Japanese"><span>🇯🇵</span><b>Japanese</b><small>Writing and tradition</small></button><button class="language-card" data-language="Spanish"><span>🇪🇸</span><b>Spanish</b><small>A language across continents</small></button><button class="language-card" data-language="French"><span>🇫🇷</span><b>French</b><small>Art, ideas and expression</small></button><button class="language-card" data-language="Korean"><span>🇰🇷</span><b>Korean</b><small>Modern culture and history</small></button></div><div class="panel phrase-panel"><div><p class="eyebrow">A WORD TO DISCOVER</p><h3 id="phraseLanguage">Japanese</h3><strong id="phraseWord">こんにちは</strong><p id="phraseMeaning">Konnichiwa — Hello</p></div><button class="outline-button" id="newPhrase">Discover another word ↗</button></div>
+        </section>
+
+        <section class="page" id="page-videos">
+          <div class="page-title-row"><div><p class="eyebrow">LISTEN • NOTICE • LEARN</p><h1>Videos</h1><p class="muted">Use videos as a chance to hear real language in context.</p></div><span class="page-symbol">▷</span></div>
+          <div class="video-grid"><article class="video-card"><div class="video-art art-one"><span>LISTEN</span><b>01</b></div><div><span class="tag">LISTENING</span><h3>Listen for the main idea</h3><p>Choose a short video and try to understand the overall message before looking up words.</p><a href="https://www.ted.com/talks" target="_blank" rel="noreferrer">Explore TED Talks ↗</a></div></article><article class="video-card"><div class="video-art art-two"><span>REPEAT</span><b>02</b></div><div><span class="tag">SPEAKING</span><h3>Try shadowing</h3><p>Listen to one short sentence, pause, and repeat it while copying the rhythm.</p><a href="https://www.youtube.com/@bbclearningenglish" target="_blank" rel="noreferrer">BBC Learning English ↗</a></div></article><article class="video-card"><div class="video-art art-three"><span>NOTICE</span><b>03</b></div><div><span class="tag">VOCABULARY</span><h3>Collect useful phrases</h3><p>Notice expressions people actually use and save a few that you want to remember.</p><a href="https://learningenglish.voanews.com/" target="_blank" rel="noreferrer">VOA Learning English ↗</a></div></article></div>
+        </section>
+
+        <section class="page" id="page-methods">
+          <div class="page-title-row"><div><p class="eyebrow">FIND WHAT WORKS FOR YOU</p><h1>Learning methods</h1><p class="muted">There is no single perfect method. Try different approaches and notice what helps.</p></div><span class="page-symbol">✦</span></div>
+          <div class="method-grid"><article class="method-card"><span>01</span><div class="method-emoji">🎧</div><h3>Active listening</h3><p>Listen to a short clip more than once. First understand the idea, then notice new expressions.</p><button data-method="Active listening">Add to my plan ↗</button></article><article class="method-card"><span>02</span><div class="method-emoji">🗣️</div><h3>Speak out loud</h3><p>Describe your day, explain an idea or retell a story using the language you are learning.</p><button data-method="Speak out loud">Add to my plan ↗</button></article><article class="method-card"><span>03</span><div class="method-emoji">🗂️</div><h3>Spaced repetition</h3><p>Review new words over several days instead of trying to memorize everything at once.</p><button data-method="Spaced repetition">Add to my plan ↗</button></article><article class="method-card"><span>04</span><div class="method-emoji">📖</div><h3>Learn through stories</h3><p>Read something interesting at a comfortable level and collect phrases from the story.</p><button data-method="Learn through stories">Add to my plan ↗</button></article></div>
+        </section>
+
+        <section class="page" id="page-books">
+          <div class="page-title-row"><div><p class="eyebrow">READ A LITTLE, DISCOVER A LOT</p><h1>Books & stories</h1><p class="muted">Choose stories that make you want to keep reading.</p></div><span class="page-symbol">▣</span></div>
+          <div class="book-list"><article class="book-row"><div class="book-cover cover-green">THE<br>SHORT<br>STORY</div><div><span class="tag">READING TIP</span><h3>Start with short stories</h3><p>Short texts can help you build confidence without feeling overwhelmed.</p></div><span class="level-badge">Beginner friendly</span></article><article class="book-row"><div class="book-cover cover-yellow">NEW<br>WORDS</div><div><span class="tag">READING TIP</span><h3>Read for meaning first</h3><p>You do not need to translate every word. Try to understand the story from context.</p></div><span class="level-badge">All levels</span></article><article class="book-row"><div class="book-cover cover-blue">YOUR<br>READING<br>NOTES</div><div><span class="tag">JOURNAL IDEA</span><h3>Keep a reading notebook</h3><p>Write a short summary and save a few expressions you would like to use.</p></div><button class="small-action" data-go="journal">Write a note →</button></article></div>
+        </section>
+
+        <section class="page" id="page-games">
+          <div class="page-title-row"><div><p class="eyebrow">PLAY WITH LANGUAGE</p><h1>Language games</h1><p class="muted">A little playful practice can make learning feel lighter.</p></div><span class="page-symbol">♧</span></div>
+          <div class="game-layout"><article class="panel game-panel"><div class="panel-head"><div><p class="eyebrow">QUICK CHALLENGE</p><h3>Word match</h3></div><span class="status-pill">English</span></div><p class="muted">Choose the correct meaning of the word.</p><div class="game-word" id="gameWord">Curious</div><div class="answer-grid" id="gameOptions"></div><p id="gameFeedback" class="muted small">Ready when you are.</p><button class="primary-button" id="newGameWord">New word ↗</button></article><article class="panel game-side"><span class="stat-icon mint">✦</span><h3>Make it a habit</h3><p class="muted">Try one small challenge whenever you have a few free minutes. Consistency matters more than speed.</p><div class="game-tip">Tip: add unfamiliar words to your Language Journal so you can revisit them later.</div><button class="outline-button full" data-go="journal">Open vocabulary →</button></article></div>
+        </section>
+
+        <section class="page" id="page-help">
+          <div class="page-title-row"><div><p class="eyebrow">WE ARE HERE TO HELP</p><h1>Feedback & help</h1><p class="muted">Share an idea, ask a question or tell us what could be better.</p></div><span class="page-symbol">?</span></div>
+          <div class="content-grid help-grid"><article class="panel form-panel"><h3>Send feedback</h3><form id="feedbackForm"><label>Your name<input id="feedbackName" placeholder="Your name"></label><label>What is this about?<select id="feedbackType"><option>Suggestion</option><option>Question</option><option>Something is not working</option><option>Something I like</option></select></label><label>Your message<textarea id="feedbackMessage" required rows="5" placeholder="Tell us what you think..."></textarea></label><button class="primary-button full">Submit feedback →</button><p class="muted tiny">Demo mode: your message will be saved in this browser only.</p></form></article><article class="panel faq-panel"><p class="eyebrow">QUICK ANSWERS</p><h3>Frequently asked questions</h3><details open><summary>How should I use Qalam Lingua?</summary><p>Choose a language, set a small goal and explore the learning sections at your own pace.</p></details><details><summary>Do I need to study every day?</summary><p>You can choose a routine that fits your life. Short, regular practice can be helpful.</p></details><details><summary>Can I track my progress?</summary><p>Yes. Add journal entries, work on goals and complete quizzes to see your activity here.</p></details><details><summary>Is my data saved?</summary><p>This demo saves information in your current browser using local storage. It is not an online account.</p></details></article></div>
+        </section>
+      </div>
+      <footer class="footer"><span>© 2026 Qalam Lingua</span><span>Every language opens a new world.</span></footer>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
