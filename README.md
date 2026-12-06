@@ -15,3 +15,8 @@ This is a front-end demo platform. Journal entries, vocabulary, goals, quiz poin
 - `index.html` — page structure and content
 - `styles.css` — colors, layout and responsive design
 - `app.js` — interactions and local data
+
+## Added media
+- Videos: local `assets/lesson.mp4` (browser-compatible copy of the original video, no cuts; original audio retained).
+- Books: local bookshelf photograph, book cover images from Project Gutenberg (internet required; local photograph fallback), and free reading links.
+- The original MOV is supplied separately inside the ZIP, outside the website folder. For GitHub Pages, upload only the contents of `Qalam_Lingua`.

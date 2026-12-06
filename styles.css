@@ -178,3 +178,16 @@ body{line-height:1.55}
   .inline-form { flex-wrap: wrap; }
   .inline-form button { width: 100%; }
 }
+
+
+/* Media additions: Videos and Books & Stories only. */
+.uploaded-video-panel{display:flex;align-items:center;gap:24px;margin-bottom:18px;overflow:hidden}
+.uploaded-video{display:block;width: min(100%, 300px);height:auto;max-height:530px;aspect-ratio:9/16;object-fit:contain;background:#101a15;border-radius:10px;flex-shrink:0}
+.uploaded-video-copy{flex:1;min-width:0}.uploaded-video-copy h3{margin:12px 0 7px}
+.bookshelf-photo{margin-bottom:18px;border-radius:13px;overflow:hidden;border:1px solid var(--line)}
+.bookshelf-photo img{width:100%;height:clamp(145px,24vw,260px);display:block;object-fit:cover;object-position:center}
+.real-book-list{margin-bottom:18px}.real-book-cover,.photo-book-cover{background-image:url('assets/bookshelf.webp');background-size:340px auto;background-position:20% 30%;overflow:hidden;box-shadow:3px 3px 0 #dce5dd}
+.real-book-cover{height:110px;width:76px;display:block}.real-book-cover img{display:block;width:100%;height:100%;object-fit:contain;background:#f5f2ea}.real-book-cover img[hidden]{display:none}
+.photo-book-cover.cover-yellow{background-position:65% 10%}.photo-book-cover.cover-blue{background-position:90% 85%}
+.book-read{text-decoration:none;white-space:nowrap}.book-read:hover{background:#d7ecde}
+@media(max-width:720px){.uploaded-video-panel{flex-direction:column;align-items:flex-start;gap:16px}.uploaded-video{align-self:center;max-height:65vh;width:auto;max-width:100%}.real-book-row{flex-wrap:wrap}.real-book-row>div:nth-child(2){min-width:100px}.book-read{margin-left:auto}}
